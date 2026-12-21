@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizarra Mágica Acrílica LED 30x20 | Envío Gratis y Pago Contra Entrega Ecuador</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neonPink: '#ff2a85',
+                        neonCyan: '#00f2fe',
+                        neonYellow: '#f9d423',
+                        darkBg: '#090d16',
+                        cardBg: '#131b2e'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Outfit', sans-serif; background-color: #090d16; color: #f1f5f9; }
+        .glow-effect {
+            box-shadow: 0 0 25px rgba(0, 242, 254, 0.3);
+        }
+        .glow-pink {
+            box-shadow: 0 0 25px rgba(255, 42, 133, 0.3);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(0, 242, 254, 0.5), 0 0 20px rgba(0, 242, 254, 0.3);
+        }
+        .text-glow-pink {
+            text-shadow: 0 0 10px rgba(255, 42, 133, 0.5), 0 0 20px rgba(255, 42, 133, 0.3);
+        }
+        .neon-border {
+            border: 2px solid rgba(0, 242, 254, 0.4);
+        }
+        .neon-border:focus-within {
+            border-color: #00f2fe;
+            box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-slate-100 antialiased selection:bg-cyan-500 selection:text-black">
+
+    <!-- Top Urgency Banner -->
+    <div class="bg-gradient-to-r from-pink-600 via-purple-600 to-cyan-500 text-white text-center py-2.5 px-4 text-xs sm:text-sm font-bold tracking-wide shadow-lg sticky top-0 z-50 flex items-center justify-center gap-2">
+        <i class="fa-solid fa-bolt animate-bounce text-yellow-300"></i>
+        <span>¡Envío 24-48h Quito & Guayaquil! 🇪🇨 El regalo de Navidad llega a tiempo</span>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="bg-darkBg/90 backdrop-blur-md border-b border-slate-800 sticky top-[38px] sm:top-[42px] z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-400 to-pink-500 flex items-center justify-center text-darkBg font-black text-xl shadow-lg">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-cyan-400 to-pink-400 bg-clip-text text-transparent">Bacana Lux</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                <a href="#beneficios" class="hover:text-cyan-400 transition">Beneficios</a>
+                <a href="#usos" class="hover:text-cyan-400 transition">Usos</a>
+                <a href="#garantia" class="hover:text-cyan-400 transition">Garantía</a>
+                <a href="#pedido" class="text-pink-400 hover:text-pink-300 font-bold transition">Pedir Ahora</a>
+            </div>
+            <a href="#pedido" class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-darkBg font-bold px-5 py-2.5 rounded-xl shadow-lg hover:shadow-cyan-500/25 transition transform hover:-translate-y-0.5 text-sm animate-pulse glow-effect">
+                <i class="fa-solid fa-cart-shopping mr-2"></i> Ordenar $24.99
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-12 pb-20 overflow-hidden">
+        <!-- Background Glow Orbs -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/3 left-1/4 w-80 h-80 bg-pink-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Column: Copy & CTAs -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-cyan-950/80 border border-cyan-500/30 text-cyan-300 text-xs font-semibold tracking-wide">
+                        <i class="fa-solid fa-star text-yellow-400"></i> Producto Más Vendido en E-Commerce 🇪🇨
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
+                        El regalo de Navidad <span class="text-glow bg-gradient-to-r from-cyan-400 to-neonCyan bg-clip-text text-transparent">que tus hijos merecen</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal">
+                        Convierte el tiempo de pantalla en creatividad luminosa. La Pizarra Mágica Acrílica LED 30x20cm es el regalo ideal para que los niños escriban, dibujen y aprendan mientras se divierten, lejos de dispositivos digitales.
+                    </p>
+
+                    <!-- Bullet points -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-left max-w-xl mx-auto lg:mx-0">
+                        <div class="flex items-center space-x-3 bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                            <div class="w-8 h-8 rounded-lg bg-green-500/20 text-green-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <span class="text-sm font-medium text-slate-200">Pago Contra Entrega (Pagas al recibir)</span>
+                        </div>
+                        <div class="flex items-center space-x-3 bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                            <div class="w-8 h-8 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-truck-fast"></i>
+                            </div>
+                            <span class="text-sm font-medium text-slate-200">Envío Gratis a Todo Ecuador</span>
+                        </div>
+                        <div class="flex items-center space-x-3 bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                            <div class="w-8 h-8 rounded-lg bg-pink-500/20 text-pink-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                            <span class="text-sm font-medium text-slate-200">Incluye 7 Marcadores de Neón + Paño</span>
+                        </div>
+                        <div class="flex items-center space-x-3 bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                            <div class="w-8 h-8 rounded-lg bg-yellow-500/20 text-yellow-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-usb"></i>
+                            </div>
+                            <span class="text-sm font-medium text-slate-200">USB: Laptop, PowerBank o Cargador</span>
+                        </div>
+                    </div>
+
+                    <!-- Price & CTA Button -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <div class="text-center sm:text-left">
+                            <span class="text-xs text-slate-400 block line-through">Precio Normal: $39.99</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-3xl sm:text-4xl font-black text-white">$24.99</span>
+                                <span class="text-xs bg-pink-600 text-white font-bold px-2 py-0.5 rounded-md">¡AHORRAS $15!</span>
+                            </div>
+                        </div>
+                        <a href="#pedido" class="w-full sm:w-auto bg-gradient-to-r from-pink-600 via-rose-600 to-orange-500 hover:from-pink-500 hover:to-orange-400 text-white font-extrabold text-lg px-8 py-4 rounded-2xl shadow-xl hover:shadow-pink-500/30 transition transform hover:-translate-y-1 text-center flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-fire text-yellow-300"></i> ¡QUIERO MI PIZARRA LED!
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Product Hero Image / Carousel Preview -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Main Glow Frame -->
+                        <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500 opacity-75 blur-xl animate-pulse"></div>
+                        <div class="relative bg-cardBg rounded-3xl p-3 border border-slate-700 shadow-2xl">
+                            <!-- Image Slider Container -->
+                            <div class="relative rounded-2xl w-full h-[380px] overflow-hidden bg-slate-900 group">
+                                <img id="heroSliderImg" src="https://i.pinimg.com/1200x/b4/28/ac/b428ac8ceb55be0aa5aa40b29417dd3a.jpg" alt="Pizarra Mágica Acrílica LED" class="w-full h-full object-cover transition-all duration-500">
+
+                                <!-- Slider Navigation Buttons -->
+                                <button onclick="prevSlide()" class="absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-darkBg/70 hover:bg-darkBg text-cyan-400 border border-cyan-500/40 flex items-center justify-center transition opacity-80 group-hover:opacity-100 shadow-lg">
+                                    <i class="fa-solid fa-chevron-left"></i>
+                                </button>
+                                <button onclick="nextSlide()" class="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-darkBg/70 hover:bg-darkBg text-cyan-400 border border-cyan-500/40 flex items-center justify-center transition opacity-80 group-hover:opacity-100 shadow-lg">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+
+                                <!-- Indicators -->
+                                <div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex space-x-1.5 bg-darkBg/60 backdrop-blur px-3 py-1.5 rounded-full border border-slate-700">
+                                    <button onclick="currentSlide(0)" class="slider-dot w-2 h-2 rounded-full bg-cyan-400 transition"></button>
+                                    <button onclick="currentSlide(1)" class="slider-dot w-2 h-2 rounded-full bg-slate-600 transition"></button>
+                                    <button onclick="currentSlide(2)" class="slider-dot w-2 h-2 rounded-full bg-slate-600 transition"></button>
+                                    <button onclick="currentSlide(3)" class="slider-dot w-2 h-2 rounded-full bg-slate-600 transition"></button>
+                                    <button onclick="currentSlide(4)" class="slider-dot w-2 h-2 rounded-full bg-slate-600 transition"></button>
+                                    <button onclick="currentSlide(5)" class="slider-dot w-2 h-2 rounded-full bg-slate-600 transition"></button>
+                                </div>
+                            </div>
+
+                            <!-- Floating badge overlay -->
+                            <div class="absolute -bottom-6 -left-6 bg-slate-900/90 backdrop-blur border border-slate-700 p-4 rounded-2xl shadow-2xl flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xl">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Garantía de Satisfacción</p>
+                                    <p class="text-sm font-bold text-white">100% Pago al Recibir</p>
+                                </div>
+                            </div>
+
+                            <div class="absolute -top-4 -right-4 bg-pink-600 text-white text-xs font-black px-4 py-2 rounded-full shadow-lg uppercase tracking-wider">
+                                ¡Stock Quito & Guayaquil!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Usos Múltiples Grid (Bars, Working, Reading, Dining) -->
+
+    <!-- Nueva Sección: Psicología Parental -->
+    <section class="py-16 bg-gradient-to-br from-slate-950/40 via-cyan-950/20 to-slate-950/40" id="psicologia">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-pink-400 font-bold uppercase tracking-wider text-xs bg-pink-950 px-3 py-1 rounded-full border border-pink-500/30">Para Padres Preocupados</span>
+                <h2 class="text-3xl sm:text-4xl font-black mt-3 text-white">¿Por qué la Pizarra LED es <span class="text-glow-pink">la mejor opción</span> para el desarrollo de tu hijo</span>
+                <p class="text-slate-400 mt-2 text-lg max-w-2xl mx-auto">Reduce el tiempo de pantalla mientras estimula la creatividad, la motricidad fina y el aprendizaje visual de manera divertida y segura.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Beneficio 1: Desarrollo Cognitivo -->
+                <div class="bg-cardBg rounded-2xl p-6 border border-slate-800 hover:border-cyan-500/50 transition group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-cyan-500/10 rounded-full blur-2xl"></div>
+                    <div class="h-48 rounded-xl bg-slate-900 mb-4 overflow-hidden relative">
+                        <img src="https://i.pinimg.com/736x/ec/b0/bc/ecb0bc0e212571d27d71eb594d64adf2.jpg" alt="Desarrollo Cognitivo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-lg font-bold">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Desarrollo Cognitivo</h3>
+                    </div>
+                    <p class="text-sm text-slate-300">Estimula la resolución de problemas, la lógica y la creatividad a través de juegos visuales interactivos con luz y color.</p>
+                </div>
+
+                <!-- Beneficio 2: Motricidad Fina -->
+                <div class="bg-cardBg rounded-2xl p-6 border border-slate-800 hover:border-pink-500/50 transition group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-pink-500/10 rounded-full blur-2xl"></div>
+                    <div class="h-48 rounded-xl bg-slate-900 mb-4 overflow-hidden relative">
+                        <img src="https://d39ru7awumhhs2.cloudfront.net/ecuador/products/209971/87934aa2-afd3-4221-80d2-b05516465384.jpeg" alt="Motricidad Fina" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center text-lg font-bold">
+                            <i class="fa-solid fa-hand-sparkles"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Motricidad Fina</h3>
+                    </div>
+                    <p class="text-sm text-slate-300">Los niños ejercitan sus manos y dedos de manera precisa al escribir y dibujar, mejorando la coordinación y la escritura.</p>
+                </div>
+
+                <!-- Beneficio 3: Reducción Pantalla -->
+                <div class="bg-cardBg rounded-2xl p-6 border border-slate-800 hover:border-yellow-500/50 transition group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-yellow-500/10 rounded-full blur-2xl"></div>
+                    <div class="h-48 rounded-xl bg-slate-900 mb-4 overflow-hidden relative">
+                        <img src="https://d39ru7awumhhs2.cloudfront.net/ecuador/products/215596/379c2526-8fe3-4504-8479-76f420cb6364.jpeg" alt="Reducción Pantalla" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-yellow-500/20 text-yellow-400 flex items-center justify-center text-lg font-bold">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Menos Tiempo Pantalla</h3>
+                    </div>
+                    <p class="text-sm text-slate-300">Una alternativa tangible y educativa que reemplaza el tiempo frente a dispositivos digitales con actividades creativas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="usos" class="py-16 bg-slate-950/60 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl sm:text-4xl font-black tracking-tight">Para la Familia y los Hijos</h2>
+                <p class="text-slate-400 mt-2">El regalo de Navidad que estimula la creatividad, reduce el tiempo de pantalla y crea momentos inolvidables en familia.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1: Creatividad Infantil -->
+                <div class="bg-cardBg rounded-2xl p-5 border border-slate-800 hover:border-cyan-500/50 transition group">
+                    <div class="h-48 rounded-xl bg-slate-900 mb-4 overflow-hidden relative">
+                        <img src="https://d39ru7awumhhs2.cloudfront.net/ecuador/products/87402/17440450851.jpg" alt="Creatividad Infantil" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute bottom-3 left-3 bg-darkBg/80 backdrop-blur px-3 py-1 rounded-lg text-xs font-bold text-cyan-400 border border-cyan-500/30">Creatividad</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Diversión Creativa</h3>
+                    <p class="text-sm text-slate-400 mt-1">Los niños dibujan y escriben con colores neón que brillan en la oscuridad, estimulando su imaginación por horas.</p>
+                </div>
+
+                <!-- Card 2: Regalo de Navidad -->
+                <div class="bg-cardBg rounded-2xl p-5 border border-slate-800 hover:border-pink-500/50 transition group">
+                    <div class="h-48 rounded-xl bg-slate-900 mb-4 overflow-hidden relative">
+                        <img src="https://i.pinimg.com/1200x/18/86/7c/18867cf396e944b4adef4ea417a46d39.jpg" alt="Sorpresa Navideña" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute bottom-3 left-3 bg-darkBg/80 backdrop-blur px-3 py-1 rounded-lg text-xs font-bold text-pink-400 border border-pink-500/30">Regalo Navideño</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Sorpresa Navideña</h3>
+                    <p class="text-sm text-slate-400 mt-1">El regalo perfecto para sorprender a los niños esta Navidad, manteniéndolos entretenidos y aprendiendo.</p>
+                </div>
+
+                <!-- Card 3: Educación y Aprendizaje -->
+                <div class="bg-cardBg rounded-2xl p-5 border border-slate-800 hover:border-yellow-500/50 transition group">
+                    <div class="h-48 rounded-xl bg-slate-900 mb-4 overflow-hidden relative">
+                        <img src="https://d39ru7awumhhs2.cloudfront.net/ecuador/products/87402/17440450853.jpg" alt="Educación" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute bottom-3 left-3 bg-darkBg/80 backdrop-blur px-3 py-1 rounded-lg text-xs font-bold text-yellow-400 border border-yellow-500/30">Educación</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Aprendizaje Luminoso</h3>
+                    <p class="text-sm text-slate-400 mt-1">Escriben letras, números y dibujos mientras desarrollan motricidad fina y coordinación ojo-mano de forma natural.</p>
+                </div>
+
+                <!-- Card 4: Tiempo en Familia -->
+                <div class="bg-cardBg rounded-2xl p-5 border border-slate-800 hover:border-purple-500/50 transition group">
+                    <div class="h-48 rounded-xl bg-slate-900 mb-4 overflow-hidden relative">
+                        <img src="https://i.pinimg.com/1200x/bd/7d/6f/bd7d6ff0ab3bb974f566c3a029576090.jpg" alt="Tiempo Familia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute bottom-3 left-3 bg-darkBg/80 backdrop-blur px-3 py-1 rounded-lg text-xs font-bold text-purple-400 border border-purple-500/30">Tiempo Familiar</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Vínculos en Familia</h3>
+                    <p class="text-sm text-slate-400 mt-1">Un actividad compartida que padres e hijos disfrutan juntos, alejando las pantallas y creando recuerdos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios Principales & Qué Incluye -->
+    <section id="beneficios" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-cyan-400 font-bold uppercase tracking-wider text-xs bg-cyan-950 px-3 py-1 rounded-full border border-cyan-500/30">Kit Completo</span>
+                <h2 class="text-3xl sm:text-4xl font-black mt-3">¿Qué viene en tu caja?</h2>
+                <p class="text-slate-300 mt-3">Todo lo necesario para empezar a crear desde el primer segundo que la recibes en casa.</p>
+
+                <ul class="space-y-4 mt-6">
+                    <li class="flex items-start space-x-4 bg-cardBg p-4 rounded-2xl border border-slate-800">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center shrink-0 font-bold">1</div>
+                        <div>
+                            <h4 class="font-bold text-white">Pizarra Acrílica LED (30x20 cm)</h4>
+                            <p class="text-sm text-slate-400">Acrílico transparente de alta transparencia con base iluminada por LEDs de bajo consumo.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start space-x-4 bg-cardBg p-4 rounded-2xl border border-slate-800">
+                        <div class="w-10 h-10 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center shrink-0 font-bold">2</div>
+                        <div>
+                            <h4 class="font-bold text-white">Set de 7 Marcadores de Neón</h4>
+                            <p class="text-sm text-slate-400">Colores vibrantes especiales que brillan intensamente al encender la luz LED.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start space-x-4 bg-cardBg p-4 rounded-2xl border border-slate-800">
+                        <div class="w-10 h-10 rounded-xl bg-yellow-500/20 text-yellow-400 flex items-center justify-center shrink-0 font-bold">3</div>
+                        <div>
+                            <h4 class="font-bold text-white">Paño Limpiador Especial</h4>
+                            <p class="text-sm text-slate-400">Borrable y reutilizable miles de veces sin dejar rayones ni manchas.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start space-x-4 bg-cardBg p-4 rounded-2xl border border-slate-800">
+                        <div class="w-10 h-10 rounded-xl bg-green-500/20 text-green-400 flex items-center justify-center shrink-0 font-bold">4</div>
+                        <div>
+                            <h4 class="font-bold text-white">Cable USB de Alimentación</h4>
+                            <p class="text-sm text-slate-400">Conéctala a tu laptop, cargador de celular o power bank portátil.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Visual Showcase -->
+            <div class="relative">
+                <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-pink-500 to-cyan-500 opacity-30 blur-xl"></div>
+                <div class="relative bg-cardBg border border-slate-800 rounded-3xl p-6 shadow-2xl space-y-6">
+                    <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                        <span class="text-sm font-semibold text-slate-300">Disponibilidad en Ecuador</span>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold border border-emerald-500/20">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Stock Inmediato
+                        </span>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center bg-slate-900 p-3.5 rounded-xl border border-slate-800">
+                            <span class="font-medium text-white flex items-center gap-2"><i class="fa-solid fa-city text-cyan-400"></i> Bodega Quito</span>
+                            <span class="text-emerald-400 font-bold text-sm">Disponible (Entrega 24h)</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-900 p-3.5 rounded-xl border border-slate-800">
+                            <span class="font-medium text-white flex items-center gap-2"><i class="fa-solid fa-city text-pink-400"></i> Bodega Guayaquil</span>
+                            <span class="text-emerald-400 font-bold text-sm">Disponible (Entrega 24h)</span>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-r from-cyan-950/80 to-blue-950/80 p-4 rounded-xl border border-cyan-500/30 text-center">
+                        <p class="text-xs text-cyan-300 uppercase tracking-wider font-bold">Método de Pago 100% Seguro</p>
+                        <p class="text-sm text-white font-medium mt-1">No pagas nada por adelantado. Recibes en la puerta de tu casa y pagas en efectivo o transferencia al mensajero.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout / Form Section (Dropi Simulated Checkout Form) -->
+    <section id="pedido" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-darkBg via-slate-900 to-darkBg pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-pink-400 font-bold uppercase tracking-wider text-xs bg-pink-950 px-3 py-1 rounded-full border border-pink-500/30">Formulario de Pedido Rápido</span>
+                <h2 class="text-3xl sm:text-5xl font-black mt-3">Haz tu Pedido <span class="text-glow-pink bg-gradient-to-r from-pink-400 to-yellow-400 bg-clip-text text-transparent">Contra Entrega</span></h2>
+                <p class="text-slate-400 mt-2">Llena tus datos a continuación. Te contactaremos por WhatsApp para confirmar tu envío gratis a Quito o Guayaquil.</p>
+            </div>
+
+            <!-- Checkout Container -->
+            <div class="bg-cardBg rounded-3xl p-6 sm:p-10 border border-slate-700 shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-pink-600 text-white text-xs font-extrabold px-6 py-1.5 rounded-bl-2xl shadow-md uppercase tracking-wider">
+                    Pago Al Recibir
+                </div>
+
+                <form id="orderForm" onsubmit="handleSubmit(event)" class="space-y-6">
+                    <!-- Product Summary Box -->
+                    <div class="bg-slate-900/80 p-4 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-16 h-16 rounded-xl bg-slate-800 overflow-hidden flex items-center justify-center shrink-0 border border-slate-700">
+                                <img src="https://d39ru7awumhhs2.cloudfront.net/ecuador/products/87402/174404508511.jpg" alt="Pizarra Mágica Acrílica LED 30x20" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Pizarra Mágica Acrílica LED 30x20cm</h4>
+                                <p class="text-xs text-slate-400">Incluye: 7 marcadores neón + paño + cable USB</p>
+                            </div>
+                        </div>
+                        <div class="text-right w-full sm:w-auto flex items-center sm:items-end justify-between sm:justify-end border-t sm:border-t-0 pt-3 sm:pt-0 border-slate-800">
+                            <div>
+                                <span class="text-xs text-slate-400 block">Total Seleccionado:</span>
+                                <span id="totalPrice" class="text-2xl font-black text-cyan-400">$24.99 USD</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Selección Visible de Ofertas (Tarjetas Seleccionables) -->
+                    <div class="space-y-3 pt-2">
+                        <label class="block text-sm font-bold text-slate-200 flex items-center gap-2">
+                            <span class="w-6 h-6 rounded-full bg-cyan-500 text-darkBg font-black text-xs flex items-center justify-center">1</span>
+                            Selecciona la Oferta que Prefieres:
+                        </label>
+                        <input type="hidden" id="quantity" value="1">
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <!-- Oferta 1: 1 Unidad -->
+                            <div id="card-offer-1" onclick="selectOffer(1)" class="offer-card cursor-pointer bg-slate-900 p-4 rounded-2xl border-2 border-cyan-400 shadow-lg shadow-cyan-500/20 transition relative">
+                                <div class="flex items-center justify-between mb-2">
+                                    <div class="flex items-center gap-2">
+                                        <div id="check-1" class="w-5 h-5 rounded-full bg-cyan-400 text-darkBg flex items-center justify-center text-xs font-bold">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                        <span class="font-extrabold text-white text-sm">1 Unidad</span>
+                                    </div>
+                                    <span class="text-[11px] font-medium text-slate-400">Individual</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="text-2xl font-black text-white">$24.99</span>
+                                    <span class="text-[11px] text-emerald-400 block mt-1 font-semibold"><i class="fa-solid fa-truck-fast mr-1"></i>Envío Gratis</span>
+                                </div>
+                            </div>
+
+                            <!-- Oferta 2: 2 Unidades (MÁS POPULAR - $39.99) -->
+                            <div id="card-offer-2" onclick="selectOffer(2)" class="offer-card cursor-pointer bg-slate-900/60 p-4 rounded-2xl border-2 border-slate-800 hover:border-pink-500/50 transition relative">
+                                <div class="absolute -top-3 right-3 bg-gradient-to-r from-pink-500 to-rose-500 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full shadow-md uppercase tracking-wider">
+                                    🔥 MÁS POPULAR
+                                </div>
+                                <div class="flex items-center justify-between mb-2">
+                                    <div class="flex items-center gap-2">
+                                        <div id="check-2" class="w-5 h-5 rounded-full bg-slate-800 text-transparent flex items-center justify-center text-xs font-bold border border-slate-700">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                        <span class="font-extrabold text-white text-sm">2 Unidades</span>
+                                    </div>
+                                </div>
+                                <div class="mt-2">
+                                    <div class="flex items-baseline gap-1.5">
+                                        <span class="text-2xl font-black text-pink-400">$39.99</span>
+                                        <span class="text-xs text-slate-500 line-through">$49.98</span>
+                                    </div>
+                                    <span class="inline-block mt-1 text-[11px] font-bold text-pink-400 bg-pink-950/80 px-2 py-0.5 rounded border border-pink-500/30">¡AHORRAS $10.00!</span>
+                                </div>
+                            </div>
+
+                            <!-- Oferta 3: 3 Unidades (MEJOR VALOR - $54.99) -->
+                            <div id="card-offer-3" onclick="selectOffer(3)" class="offer-card cursor-pointer bg-slate-900/60 p-4 rounded-2xl border-2 border-slate-800 hover:border-yellow-500/50 transition relative">
+                                <div class="absolute -top-3 right-3 bg-gradient-to-r from-yellow-500 to-amber-500 text-darkBg text-[10px] font-black px-2.5 py-0.5 rounded-full shadow-md uppercase tracking-wider">
+                                    ⭐ MAYOR AHORRO
+                                </div>
+                                <div class="flex items-center justify-between mb-2">
+                                    <div class="flex items-center gap-2">
+                                        <div id="check-3" class="w-5 h-5 rounded-full bg-slate-800 text-transparent flex items-center justify-center text-xs font-bold border border-slate-700">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                        <span class="font-extrabold text-white text-sm">3 Unidades</span>
+                                    </div>
+                                </div>
+                                <div class="mt-2">
+                                    <div class="flex items-baseline gap-1.5">
+                                        <span class="text-2xl font-black text-yellow-400">$54.99</span>
+                                        <span class="text-xs text-slate-500 line-through">$74.97</span>
+                                    </div>
+                                    <span class="inline-block mt-1 text-[11px] font-bold text-yellow-400 bg-yellow-950/80 px-2 py-0.5 rounded border border-yellow-500/30">¡AHORRAS $20.00!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Personal Information Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Nombre <span class="text-pink-500">*</span></label>
+                            <input type="text" id="nombre" required placeholder="Ej. Carlos" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Apellido <span class="text-pink-500">*</span></label>
+                            <input type="text" id="apellido" required placeholder="Ej. Mendoza" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Número de WhatsApp (Para confirmar) <span class="text-pink-500">*</span></label>
+                            <div class="flex">
+                                <span class="bg-slate-800 border border-r-0 border-slate-700 rounded-l-xl px-3 py-3 text-sm text-slate-300 flex items-center font-medium">🇪🇨 +593</span>
+                                <input type="tel" id="telefono" required placeholder="991234567" class="w-full bg-slate-900 border border-slate-700 rounded-r-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Correo Electrónico (Opcional)</label>
+                            <input type="email" id="email" placeholder="tucorreo@gmail.com" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                        </div>
+                    </div>
+
+                    <!-- Location Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Provincia <span class="text-pink-500">*</span></label>
+                            <select id="provincia" required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                                <option value="">Selecciona tu provincia</option>
+<option value="Pichincha">Pichincha (Quito y Alrededores) – 24-48h</option>
+<option value="Guayas">Guayas (Guayaquil y Alrededores) – 24-48h</option>
+<option value="Azuay">Azuay (Cuenca) – 48-72h</option>
+<option value="Tungurahua">Tungurahua (Ambato) – 48-72h</option>
+<option value="Manabi">Manabí – 48-72h</option>
+<option value="Santo Domingo de los Tsáchilas">Santo Domingo – 48-72h</option>
+<option value="Los Rios">Los Ríos – 48-72h</option>
+<option value="El Oro">El Oro (Machala) – 48-72h</option>
+<option value="Napo">Napo – 72-96h</option>
+<option value="Morona Santiago">Morona Santiago – 72-96h</option>
+<option value="Pastaza">Pastaza – 72-96h</option>
+<option value="Zamora Chinchipe">Zamora Chinchipe – 72-96h</option>
+<option value="Galápagos">Galápagos – 72-96h</option>
+<option value="Sucumbíos">Sucumbíos – 72-96h</option>
+<option value="Orellana">Orellana – 72-96h</option>
+<option value="Otra">Otra Provincia de Ecuador – Consultar tiempo</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Ciudad / Cantón <span class="text-pink-500">*</span></label>
+                            <input type="text" id="ciudad" required placeholder="Ej. Quito / Guayaquil" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1.5">Dirección Exacta de Entrega <span class="text-pink-500">*</span></label>
+                        <input type="text" id="direccion" required placeholder="Calle principal, número de casa/edificio, intersección" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1.5">Referencias para el Mensajero (Opcional)</label>
+                        <input type="text" id="referencia" placeholder="Ej. Casa de rejas negras, junto a la tienda Don Juan" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 transition">
+                    </div>
+
+                    <!-- Summary & Submit Button -->
+                    <div class="pt-4 border-t border-slate-800 space-y-4">
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-slate-400">Envío a domicilio:</span>
+                            <span class="text-emerald-400 font-bold uppercase">¡Gratis!</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-slate-400">Modalidad de pago:</span>
+                            <span class="text-cyan-400 font-bold">Pago Contra Entrega (Efectivo / Transferencia al recibir)</span>
+                        </div>
+                        <div class="flex justify-between items-center text-base font-extrabold border-t border-slate-800 pt-3">
+                            <span class="text-white">Total a Pagar:</span>
+                            <span id="finalTotalDisplay" class="text-2xl text-pink-400">$24.99 USD</span>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-emerald-500 via-green-600 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-black text-lg py-4 rounded-2xl shadow-xl hover:shadow-emerald-500/30 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i> CONFIRMAR PEDIDO (PAGO AL RECIBIR)
+                        </button>
+
+                        <p class="text-center text-xs text-slate-500 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-lock text-emerald-400"></i> Tus datos están protegidos y solo se usarán para despachar tu pedido.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal (Hidden by default) -->
+    <div id="successModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm hidden p-4">
+        <div class="bg-cardBg border border-slate-700 rounded-3xl max-w-md w-5/6 p-6 sm:p-8 text-center space-y-6 shadow-2xl relative animate-in fade-in zoom-in duration-300">
+            <div class="w-20 h-20 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto text-4xl border border-emerald-500/40">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <div>
+                <h3 class="text-2xl font-black text-white">¡Pedido Registrado con Éxito!</h3>
+                <p class="text-sm text-slate-300 mt-2">Para completar tu envío gratis a <span id="modalCiudad" class="text-cyan-400 font-bold">Quito/Guayaquil</span>, presiona el botón para enviar los detalles a nuestro WhatsApp de confirmación.</p>
+            </div>
+            <div class="bg-slate-900 p-4 rounded-xl text-left text-xs text-slate-300 space-y-1 border border-slate-800">
+                <p><strong>Cliente:</strong> <span id="sumNombre"></span> <span id="sumApellido"></span></p>
+                <p><strong>Teléfono:</strong> <span id="sumTelefono"></span></p>
+                <p><strong>Dirección:</strong> <span id="sumDireccion"></span></p>
+                <p><strong>Total:</strong> <span id="sumTotal" class="text-pink-400 font-bold"></span></p>
+            </div>
+            <div class="space-y-3">
+                <a id="whatsappBtn" href="#" target="_blank" class="w-full bg-green-500 hover:bg-green-600 text-darkBg font-black py-3.5 px-6 rounded-xl shadow-lg flex items-center justify-center gap-2 text-base transition">
+                    <i class="fa-brands fa-whatsapp text-xl text-darkBg"></i> ENVIAR PEDIDO POR WHATSAPP
+                </a>
+                <button onclick="closeModal()" class="w-full bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold py-2.5 rounded-xl text-xs transition">
+                    Cerrar y Volver
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section id="garantia" class="py-16 bg-slate-950/40 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-black">Preguntas Frecuentes</h2>
+                <p class="text-slate-400 mt-2">Todo lo que necesitas saber sobre tu compra contra entrega.</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-cardBg rounded-2xl p-6 border border-slate-800">
+                    <h4 class="font-bold text-white text-base flex items-center gap-3">
+                        <i class="fa-solid fa-circle-question text-cyan-400"></i> ¿Cómo funciona el Pago Contra Entrega?
+                    </h4>
+                    <p class="text-sm text-slate-300 mt-2">Haces tu pedido hoy, nosotros lo despachamos desde nuestras bodegas en Quito o Guayaquil, y le pagas en efectivo o transferencia directamente al repartidor cuando el producto llega a la puerta de tu casa.</p>
+                </div>
+                <div class="bg-cardBg rounded-2xl p-6 border border-slate-800">
+                    <h4 class="font-bold text-white text-base flex items-center gap-3">
+                        <i class="fa-solid fa-circle-question text-cyan-400"></i> ¿Cuánto tarda en llegar el pedido?
+                    </h4>
+                    <p class="text-sm text-slate-300 mt-2">Para Quito y Guayaquil urbano, el tiempo de entrega es de 24 a 48 horas laborables. Para otras provincias, de 2 a 3 días a través de nuestras transportadoras aliadas.</p>
+                </div>
+                <div class="bg-cardBg rounded-2xl p-6 border border-slate-800">
+                    <h4 class="font-bold text-white text-base flex items-center gap-3">
+                        <i class="fa-solid fa-circle-question text-cyan-400"></i> ¿El envío realmente es gratis?
+                    </h4>
+                    <p class="text-sm text-slate-300 mt-2">Sí, el costo de envío a domicilio es completamente gratuito en Quito y Guayaquil por tiempo limitado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darkBg border-t border-slate-800 py-12 pb-28 md:pb-12 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-4">
+            <p class="text-slate-400 font-medium">Bacana Lux &bull; Venta Segura con Dropi E-Commerce</p>
+            <p>&copy; 2026 Todos los derechos reservados. Operando en Quito y Guayaquil.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA Bar -->
+    <div class="fixed bottom-0 left-0 right-0 p-4 bg-darkBg/95 backdrop-blur border-t border-slate-700 z-50 md:hidden shadow-2xl">
+        <a href="#pedido" class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-pink-600 to-orange-500 text-white font-black py-4 rounded-xl shadow-lg hover:shadow-pink-500/25 transition">
+            <i class="fa-solid fa-cart-shopping"></i> ¡Pedir Pizarra Ahora!
+        </a>
+    </div>
+
+    <!-- JavaScript for Dynamic Pricing & WhatsApp Checkout Simulation -->
+    <script>
+        const prices = {
+            1: 24.99,
+            2: 39.99,
+            3: 54.99
+        };
+
+        function selectOffer(qty) {
+            document.getElementById('quantity').value = qty;
+
+            // Update card styling
+            [1, 2, 3].forEach(id => {
+                const card = document.getElementById(`card-offer-${id}`);
+                const check = document.getElementById(`check-${id}`);
+                if (id === qty) {
+                    let borderClass = "border-cyan-400";
+                    if (id === 2) borderClass = "border-pink-500";
+                    if (id === 3) borderClass = "border-yellow-400";
+
+                    card.className = `offer-card cursor-pointer bg-slate-900 p-4 rounded-2xl border-2 ${borderClass} shadow-xl transition relative`;
+
+                    let bgCheck = "bg-cyan-400";
+                    if (id === 2) bgCheck = "bg-pink-500 text-white";
+                    if (id === 3) bgCheck = "bg-yellow-400 text-darkBg";
+
+                    check.className = `w-5 h-5 rounded-full ${bgCheck} flex items-center justify-center text-xs font-bold`;
+                } else {
+                    card.className = "offer-card cursor-pointer bg-slate-900/60 p-4 rounded-2xl border-2 border-slate-800 hover:border-slate-700 transition relative";
+                    check.className = "w-5 h-5 rounded-full bg-slate-800 text-transparent flex items-center justify-center text-xs font-bold border border-slate-700";
+                }
+            });
+
+            updateTotal();
+        }
+
+        function updateTotal() {
+            const qty = parseInt(document.getElementById('quantity').value) || 1;
+            const price = prices[qty];
+            document.getElementById('totalPrice').innerText = `$${price.toFixed(2)} USD`;
+            document.getElementById('finalTotalDisplay').innerText = `$${price.toFixed(2)} USD`;
+        }
+
+        function handleSubmit(event) {
+            event.preventDefault();
+
+            const qty = document.getElementById('quantity').value;
+            const nombre = document.getElementById('nombre').value;
+            const apellido = document.getElementById('apellido').value;
+            const telefono = document.getElementById('telefono').value;
+            const provincia = document.getElementById('provincia').value;
+            const ciudad = document.getElementById('ciudad').value;
+            const direccion = document.getElementById('direccion').value;
+            const referencia = document.getElementById('referencia').value || 'Ninguna';
+            const total = prices[qty];
+
+            // Fill modal summary
+            document.getElementById('modalCiudad').innerText = ciudad;
+            document.getElementById('sumNombre').innerText = nombre;
+            document.getElementById('sumApellido').innerText = apellido;
+            document.getElementById('sumTelefono').innerText = `+593 ${telefono}`;
+            document.getElementById('sumDireccion').innerText = `${direccion} (${referencia}) - ${provincia}`;
+            document.getElementById('sumTotal').innerText = `$${total.toFixed(2)} USD (${qty} Pizarra${qty > 1 ? 's' : ''})`;
+
+            // Construct WhatsApp Message (Dropi order format)
+            const waNumber = "593991234567"; // Reemplaza con tu número de WhatsApp de ventas
+            const message = `¡Hola! 👋 Quiero confirmar mi pedido de Dropi:\n\n` +
+                `📦 *Producto:* Pizarra Mágica Acrílica LED 30x20\n` +
+                `🔢 *Cantidad:* ${qty} unidad(es)\n` +
+                `💰 *Total a Pagar:* $${total.toFixed(2)} USD (Pago Contra Entrega)\n\n` +
+                `👤 *Cliente:* ${nombre} ${apellido}\n` +
+                `📞 *Teléfono:* +593 ${telefono}\n` +
+                `📍 *Provincia:* ${provincia}\n` +
+                `🏙️ *Ciudad:* ${ciudad}\n` +
+                `🏠 *Dirección:* ${direccion}\n` +
+                `📌 *Referencia:* ${referencia}\n\n` +
+                `_¡Quedo a la espera de la confirmación de envío!_`;
+
+            const encodedMessage = encodeURIComponent(message);
+            document.getElementById('whatsappBtn').href = `https://wa.me/${waNumber}?text=${encodedMessage}`;
+
+            // Show Modal
+            document.getElementById('successModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('successModal').classList.add('hidden');
+        }
+    </script>
+<script>
+        // Hero Image Slider
+        const slideImages = [
+            'https://i.pinimg.com/1200x/b4/28/ac/b428ac8ceb55be0aa5aa40b29417dd3a.jpg',
+            'https://i.pinimg.com/1200x/86/25/33/862533c5d54df2e54cd212711a0ee5d9.jpg',
+            'https://i.pinimg.com/736x/81/17/7f/81177f9811df4502e2b819ed5b58f5ca.jpg',
+            'https://i.pinimg.com/1200x/18/86/7c/18867cf396e944b4adef4ea417a46d39.jpg',
+            'https://i.pinimg.com/736x/8c/ce/03/8cce03e4f4c580e00b052ddf3a74cec6.jpg',
+            'https://i.pinimg.com/736x/76/fc/ca/76fcca4cddf13c3be2074d84d530e3c5.jpg'
+        ];
+
+        let currentSlideIndex = 0;
+
+        function showSlide(n) {
+            const img = document.getElementById('heroSliderImg');
+            currentSlideIndex = (n + slideImages.length) % slideImages.length;
+            img.src = slideImages[currentSlideIndex];
+            updateDots();
+        }
+
+        function nextSlide() {
+            showSlide(currentSlideIndex + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentSlideIndex - 1);
+        }
+
+        function currentSlide(n) {
+            showSlide(n);
+        }
+
+        function updateDots() {
+            const dots = document.querySelectorAll('.slider-dot');
+            dots.forEach((dot, idx) => {
+                if (idx === currentSlideIndex) {
+                    dot.style.background = 'cyan-400';
+                } else {
+                    dot.style.background = 'slate-600';
+                }
+            });
+        }
+
+        // Auto-advance slider every 5 seconds
+        let slideInterval = setInterval(() => {
+            nextSlide();
+        }, 5000);
+
+        // Pause auto-advance on mouse over, resume on mouse out
+        const sliderContainer = document.querySelector('.relative.rounded-2xl.w-full.h-\[380px\].overflow-hidden.bg-slate-900.group');
+        if (sliderContainer) {
+            sliderContainer.addEventListener('mouseover', () => {
+                clearInterval(slideInterval);
+            });
+            sliderContainer.addEventListener('mouseout', () => {
+                slideInterval = setInterval(() => {
+                    nextSlide();
+                }, 5000);
+            });
+        }
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', () => {
+            showSlide(0);
+        });
+</script>
+</body>
+</html>
